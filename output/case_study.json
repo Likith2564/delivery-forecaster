@@ -1,0 +1,54 @@
+{
+ "pace_before": [
+  18,
+  12,
+  16,
+  12,
+  12,
+  6,
+  3,
+  11,
+  14,
+  14,
+  14,
+  8
+ ],
+ "pace_after": [
+  9,
+  10,
+  10,
+  6,
+  5,
+  27,
+  8,
+  17,
+  10,
+  23,
+  11,
+  11
+ ],
+ "start": {
+  "chance_all_by_deadline": 0.0854,
+  "deadline": "2026-09-27",
+  "all_p50": "2026-10-11",
+  "all_p85": "2026-10-25",
+  "release_1_items": 81
+ },
+ "review": {
+  "date": "2026-09-06",
+  "done": 40,
+  "release_1_left": 41,
+  "release_1_chance": 0.0162,
+  "release_1_p85": "2026-10-18",
+  "items_that_fit": 21,
+  "items_to_move": 20,
+  "all_left": 63,
+  "all_p50": "2026-11-08",
+  "all_p85": "2026-11-22"
+ },
+ "actual": {
+  "reduced_release_1": "2026-09-13",
+  "original_release_1": "2026-09-27",
+  "all": "2026-10-11"
+ }
+}
